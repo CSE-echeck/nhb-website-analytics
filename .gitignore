@@ -1,0 +1,10 @@
+# Raw website logs contain visitor IP addresses
+data/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python-generated files
+__pycache__/
